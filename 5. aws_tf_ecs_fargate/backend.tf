@@ -1,6 +1,6 @@
 terraform {
   backend "s3" {
-    bucket  = "my-terraform-state-bobby"
+    bucket  = "my-terraform-state-alleoko"
     region  = "us-east-1"
     key     = "ecs-fargate/terraform.tfstate"
     encrypt = true
